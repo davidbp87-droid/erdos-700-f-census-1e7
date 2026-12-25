@@ -1,0 +1,5 @@
+brute exact-binomial check composite n<=2000: OK
+second implementation f>sqrt count n<=20000: 793
+sampled large n second-implementation check: OK
+known values + negative controls: OK
+RESULT: ALL VERIFIED
