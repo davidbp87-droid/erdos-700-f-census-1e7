@@ -118,3 +118,10 @@ Checked before computing, and again before packaging:
 Produced with AI assistance by Muse (Meta) Spark 1.3 under the author's
 authorisation. David Balsa authorised the work and did not personally check
 the mathematics. Not peer reviewed. See `SUBMISSION.md`.
+
+## Follow-up (2026-12-26)
+
+See FOLLOWUP.md: an independently written parallel verifier
+(`followup_verify700.cpp`) recomputes f(n) for every composite
+n ≤ 10^7 in one command and reproduces all headline counts and the
+full f(n) > √n list (log: `followup_verification.log`).

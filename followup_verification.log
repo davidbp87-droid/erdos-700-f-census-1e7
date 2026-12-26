@@ -1,0 +1,7 @@
+[control] direct all-k brute force composite n<=200: PASS
+[control] known values: done
+[full] composite=9335420 f>sqrt=157823 f=n/P=4589754 f=n/Q=4612695 maxf=92825 at n=9375325 (1228.8s)
+  headline counts PASS
+  f>sqrt list vs /home/hatch/workspace/erdos-research/publish-700/f_gt_sqrt_1e7.txt (157823 pairs): PASS
+[negative control] tampered list DETECTED
+OVERALL PASS
